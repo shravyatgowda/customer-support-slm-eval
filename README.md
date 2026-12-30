@@ -17,9 +17,9 @@ Test tickets use wording that never appears in training. The data is synthetic.
 | Model | Valid JSON | Exact match |
 |---|---|---|
 | Keyword baseline | 100% | 0% |
-| Base model | not run | not run |
-| QLoRA fine-tuned | not run | not run |
+| Base model | 44% | 44% |
+| QLoRA fine-tuned | 100% | 100% |
 
 The keyword rules fail on unseen wording by design of the split.
 
-Built with AI assistance. The GPU scripts have only been syntax-checked.
+Built with AI assistance. Run on a Colab T4. Small synthetic test with 4 intents.

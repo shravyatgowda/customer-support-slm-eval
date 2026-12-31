@@ -1,0 +1,10 @@
+{"text": "bhai mera order OD48213 kab aayega??", "label": {"intent": "track_order", "order_id": "OD48213"}}
+{"text": "pls cancl it, orderd by mistake", "label": {"intent": "cancel_order", "order_id": ""}}
+{"text": "where's my parcel?? OD73920 showing shipped from 5 days", "label": {"intent": "track_order", "order_id": "OD73920"}}
+{"text": "paisa wapas chahiye for OD55102, item was broken", "label": {"intent": "refund", "order_id": "OD55102"}}
+{"text": "galat address daal diya, OD61877 ko office pe bhejo", "label": {"intent": "change_address", "order_id": "OD61877"}}
+{"text": "dont send OD30456 anymore, got it cheaper elsewhere", "label": {"intent": "cancel_order", "order_id": "OD30456"}}
+{"text": "returned it last week still no money in my acc", "label": {"intent": "refund", "order_id": ""}}
+{"text": "i shifted house yesterday, can u deliver to new place", "label": {"intent": "change_address", "order_id": ""}}
+{"text": "trackng not updating od82914 pls chk", "label": {"intent": "track_order", "order_id": "OD82914"}}
+{"text": "dont want refund, just cancel OD19563 before dispatch", "label": {"intent": "cancel_order", "order_id": "OD19563"}}

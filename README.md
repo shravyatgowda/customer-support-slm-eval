@@ -22,4 +22,4 @@ Test tickets use wording that never appears in training. The data is synthetic.
 
 The keyword rules fail on unseen wording by design of the split.
 
-Built with AI assistance. Run on a Colab T4. Small synthetic test with 4 intents.
+Built with AI assistance. Run on a Colab T4. Small synthetic test with 4 intents. Hard test: 100 messy tickets, mostly drafted with AI assistance.

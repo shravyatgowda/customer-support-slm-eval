@@ -42,3 +42,12 @@ python src/evaluate.py base
 python src/evaluate.py tuned
 python src/validate.py
 ```
+
+## Comparison with Gemini 3.5 Flash-Lite (same 100 tickets)
+
+| Model | Model alone | With validator | Time per ticket |
+|---|---|---|---|
+| Fine-tuned Qwen (T4) | 66% | 92% | 0.84 s |
+| Gemini API | 67% | 100% | 1.47 s |
+
+Gemini was run with JSON output mode. Its time includes the network call. The small model did not beat the API on accuracy. GPU cost was not measured, so no cost advantage is claimed.
